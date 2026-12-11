@@ -1,0 +1,14 @@
+.env
+backend/.env
+frontend/.env
+frontend/node_modules/
+frontend/dist/
+frontend/playwright-report/
+frontend/test-results/
+backend/target/
+*.log
+.vscode/
+.idea/
+.DS_Store
+
+*.tsbuildinfo
