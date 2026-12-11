@@ -1,5 +1,7 @@
 # Hybrid LLM Chat
 
+> **English summary:** Hybrid LLM Chat is a proof of concept that runs a local model (Qwen3 1.7B via Ollama) and measures latency, token usage and API cost per request, to find out when a local model can replace paid cloud LLM calls. The backend is written in Rust (Axum) with PostgreSQL, and the React + TypeScript frontend streams answers over Server-Sent Events (SSE). Unit tests run without external services, and an end-to-end Playwright test exercises the full stack against the real local model, with no mocked LLM responses. Cloud providers and automatic routing are planned but not implemented yet.
+
 PoC para medir quando um modelo local atende solicitações com qualidade suficiente e reduz chamadas pagas a LLMs cloud. A primeira versão usa **Qwen3 1.7B no Ollama**, Rust/Axum, PostgreSQL e React. Funciona sem chave de API. Cloud está não configurado; Auto permanece desativado. RAG está fora do escopo deste MVP.
 
 ```mermaid
